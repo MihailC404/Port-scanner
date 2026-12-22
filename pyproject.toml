@@ -1,0 +1,7 @@
+[project]
+name = "net-scanner"
+version = "0.1.0"
+description = "Простой консольный сканер портов и сетевых служб"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
